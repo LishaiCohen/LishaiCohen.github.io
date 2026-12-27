@@ -93,3 +93,6 @@
 .playtika-chart-note{margin-top:8px;font-size:12.5px;line-height:1.65;color:var(--dim)}
 @media(max-width:639px){.playtika-chart{padding:14px 10px 12px}.chart-value{font-size:23px}.chart-axis{font-size:15px}.chart-xlabel{font-size:17px}}
 .chart-axis,.chart-value,.chart-badge-text-ig,.chart-badge-text-fb{direction:ltr;unicode-bidi:embed}
+/* FUP Galil letter spacing (Lishai, 2026-12-27): Hebrew/RTL only */
+[dir=rtl]{letter-spacing:.02em}
+[dir=rtl] .tracking-tight{letter-spacing:.02em}
