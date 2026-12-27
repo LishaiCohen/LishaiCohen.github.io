@@ -73,19 +73,23 @@
 .playtika-chart-legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12.5px;font-weight:700;color:var(--dim)}
 .playtika-chart-legend>span{display:inline-flex;align-items:center;gap:7px}
 .chart-swatch{display:inline-block;width:26px;height:0;border-top:4px solid var(--accent);border-radius:2px}
-.chart-swatch-fb{border-top:3px dashed var(--pink)}
+.chart-swatch-fb{border-top:4px solid #ff2e9a}
+.chart-swatch-tw{border-top:4px solid #1da1f2}
 .playtika-chart-svg{display:block;width:100%;height:auto;margin-top:6px}
 .chart-grid{stroke:rgba(255,255,255,.09);stroke-width:1}
 .chart-axis{fill:#8b8b99;font-size:13px;font-weight:600}
 .chart-xlabel{fill:#c9c9d4;font-size:15px;font-weight:800}
 .chart-line-ig{fill:none;stroke:var(--accent);stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
-.chart-line-fb{fill:none;stroke:var(--pink);stroke-width:4;stroke-linecap:round;stroke-dasharray:9 8}
+.chart-line-fb{fill:none;stroke:#ff2e9a;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+.chart-line-tw{fill:none;stroke:#1da1f2;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
 .chart-range{stroke:var(--pink);stroke-width:2.5;stroke-linecap:round;opacity:.85}
 .chart-point-ig{fill:#0b0b0f;stroke:var(--accent);stroke-width:4}
-.chart-point-fb{fill:#0b0b0f;stroke:var(--pink);stroke-width:3.5}
+.chart-point-fb{fill:#0b0b0f;stroke:#ff2e9a;stroke-width:4}
+.chart-point-tw{fill:#0b0b0f;stroke:#1da1f2;stroke-width:4}
 .chart-value{font-size:21px;font-weight:900}
 .chart-value-ig{fill:var(--accent)}
-.chart-value-fb{fill:#ff8296}
+.chart-value-fb{fill:#ff2e9a}
+.chart-value-tw{fill:#1da1f2}
 .chart-badge-ig{fill:var(--accent)}
 .chart-badge-text-ig{fill:#0b0b0f;font-size:18px;font-weight:900}
 .chart-badge-fb{fill:rgba(255,59,92,.16);stroke:var(--pink);stroke-width:1.5}
