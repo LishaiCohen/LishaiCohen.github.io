@@ -64,10 +64,6 @@
 .bp-slide{border-color:rgba(255,255,255,.85)}
 .bp-cap{background:#072a66;color:#fff}
 
-/* Highlight nav icons: uniform black / yellow / white */
-.highlight-ring{background:conic-gradient(from 210deg,var(--accent),#fff,var(--accent))}
-.highlight-icon{display:flex;align-items:center;justify-content:center;aspect-ratio:1/1;width:100%;border:3px solid var(--bg);border-radius:9999px;background:#0b0b0f;color:var(--accent)}
-.highlight-icon svg{width:42%;height:42%}
 /* Centered CV download in contact */
 .contact-cv{grid-column:1/-1;justify-self:center;width:min(100%,340px);margin-top:6px}
 /* Playtika growth chart: Instagram yellow solid, Facebook pink dashed */
