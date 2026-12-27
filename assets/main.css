@@ -100,3 +100,17 @@
 /* FUP Galil letter spacing (Lishai, 2026-12-27): Hebrew/RTL only */
 [dir=rtl]{letter-spacing:.02em}
 [dir=rtl] .tracking-tight{letter-spacing:.02em}
+
+/* Mobile hamburger navigation */
+.nav-burger{display:none}
+@media (max-width:640px){
+  header nav{position:relative}
+  .nav-burger{display:flex;align-items:center;justify-content:center;gap:.5rem;width:100%;min-height:2.75rem;border:0;border-radius:1rem;background:transparent;color:#fff;font:inherit;font-weight:800;cursor:pointer}
+  .nav-burger .bars{display:inline-flex;flex-direction:column;gap:4px}
+  .nav-burger .bars span{display:block;width:20px;height:2px;background:var(--accent,#FFD500);border-radius:2px;transition:transform .2s,opacity .2s}
+  header nav.nav-open .nav-burger .bars span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+  header nav.nav-open .nav-burger .bars span:nth-child(2){opacity:0}
+  header nav.nav-open .nav-burger .bars span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+  header nav>div{display:none!important;margin-top:.375rem}
+  header nav.nav-open>div{display:grid!important}
+}
