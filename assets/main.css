@@ -54,3 +54,12 @@
 .fb-metrics>span{display:inline-flex;align-items:center;gap:3px}
 @media(max-width:639px){.fb-card:last-child{grid-column:span 2;width:calc(50% - 4px);margin-inline:auto}}
 @media(prefers-reduced-motion:reduce){.fb-card img.fb-media,.fb-play{transition:none}.fb-card:hover img.fb-media{transform:none}}
+/* Community Blueprints: blueprint-paper blue with drafting grid */
+.bp-section{background-color:#0b3d91;background-image:linear-gradient(rgba(255,255,255,.16) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.16) 1px,transparent 1px),linear-gradient(rgba(255,255,255,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.08) 1px,transparent 1px);background-size:120px 120px,120px 120px,24px 24px,24px 24px;color:#fff}
+.bp-section .bp-badge{background:#fff;color:#0b3d91}
+.bp-section p{color:rgba(255,255,255,.94)}
+.bp-section blockquote{border-color:#fff}
+.bp-section blockquote footer{color:rgba(255,255,255,.78)}
+.bp-chip{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.5);color:#fff}
+.bp-slide{border-color:rgba(255,255,255,.85)}
+.bp-cap{background:#072a66;color:#fff}
